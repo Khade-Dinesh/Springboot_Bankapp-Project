@@ -3,6 +3,8 @@
 A full-stack banking application built with Spring Boot, MySQL, Thymeleaf, and Docker. This project allows users to register, log in securely, manage their bank accounts, deposit funds, withdraw money, transfer money between users, and view complete transaction history.
 
 ---
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 154850" src="https://github.com/user-attachments/assets/eba1fc60-9eee-4004-96db-b7fb0ff35f73" />
+
 
 ## 🚀 Features
 
@@ -116,25 +118,37 @@ Every transaction is recorded and displayed with:
 
 ### Login Page
 
-<img width="100%" alt="Login Page" src="screenshots/login.png">
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 154715" src="https://github.com/user-attachments/assets/c4b015df-cfce-4896-8088-52a81ed37258" />
+
 
 ---
 
 ### Dashboard
 
-<img width="100%" alt="Dashboard" src="screenshots/dashboard.png">
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 154815" src="https://github.com/user-attachments/assets/b0cee557-acba-40ff-aeb4-e6a4de627998" />
+
+
 
 ---
 
 ### Deposit Money
 
-<img width="100%" alt="Deposit" src="screenshots/deposit.png">
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 154836" src="https://github.com/user-attachments/assets/c2dee004-87e5-4cad-9ac2-49586adc78f9" />
+
+### Withdrawal Money
+
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 163810" src="https://github.com/user-attachments/assets/968d5190-5800-4b4e-a128-ecf204c0469b" />
 
 ---
+### Transfer Money
 
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 163946" src="https://github.com/user-attachments/assets/91fa5a63-367b-4067-aff8-cd210ec4e042" />
+
+---
 ### Transaction History
 
-<img width="100%" alt="Transactions" src="screenshots/transactions.png">
+<img width="1920" height="1020" alt="Screenshot 2026-07-31 155059" src="https://github.com/user-attachments/assets/dc28f6ec-3570-45bf-9ad2-7b9666fa79ab" />
+
 
 ---
 
